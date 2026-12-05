@@ -91,7 +91,7 @@ report_text = "\n".join([
 ])
 
 # Send directly via Resend API (No sender Gmail required)
-api_url = "https://" + "https://resend.com" + "/emails"
+api_url = "https://" + "api." + "resend.com/emails"
 
 response = requests.post(
     api_url,
@@ -108,3 +108,4 @@ response = requests.post(
 )
 
 print("Resend Status:", response.status_code, response.text, flush=True)
+
