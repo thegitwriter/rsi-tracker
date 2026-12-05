@@ -105,4 +105,3 @@ response = requests.post(
     }
 )
 
-print("Status:", response.status_code, response.text)
