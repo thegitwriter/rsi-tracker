@@ -2,7 +2,7 @@ APOLLO.NS
 ZENTEC.NS
 GPPL.NS
 JSWENERGY.NS
-MEDBIO.NS
+MOLBIO.NS
 ENGINERSIN.NS
 SILVERBEES.NS
 STLTECH.NS
@@ -17,8 +17,8 @@ GTLINFRA.NS
 ASHOKA.NS
 LEMONTREE.NS
 FIRSTCRY.NS
-ICICIGOLD.NS
-JYOCNC.NS
+GOLDIETF.NS
+JYOTICNC.NS
 HAL.NS
 CUMMINSIND.NS
 LT.NS
@@ -67,5 +67,3 @@ KPIGREEN.NS
 IDEA.NS
 IRB.NS
 SPANDANA.NS
-
-*(Note: That totals **69 tickers** across all 8 images. Let me know if you also want these exported with quantities, average buy prices, or current market values!)*
