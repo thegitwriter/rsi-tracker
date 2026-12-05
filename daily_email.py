@@ -105,3 +105,4 @@ response = requests.post(
     }
 )
 
+print("Resend Status:", response.status_code, response.text, flush=True)
