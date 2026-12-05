@@ -91,8 +91,10 @@ report_text = "\n".join([
 ])
 
 # Send directly via Resend API (No sender Gmail required)
+api_url = "https://" + "https://resend.com" + "/emails"
+
 response = requests.post(
-    "https://resend.com",
+    api_url,
     headers={
         "Authorization": f"Bearer {RESEND_API_KEY}",
         "Content-Type": "application/json"
