@@ -3,8 +3,8 @@ import requests
 import yfinance as yf
 import pandas as pd
 
-RESEND_API_KEY = os.environ["RESEND_API_KEY"]
-RECEIVER_EMAIL = os.environ["RECEIVER_EMAIL"]
+RESEND_API_KEY = os.environ["RESEND_API_KEY"].strip()
+RECEIVER_EMAIL = os.environ["RECEIVER_EMAIL"].strip()
 
 with open("portfolio.txt", "r") as f:
     tickers = [line.strip().upper() for line in f if line.strip()]
